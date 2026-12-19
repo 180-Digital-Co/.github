@@ -11,5 +11,7 @@ Current Flagship Release
 2027 Roadmap & Upcoming Releases
 
 • January 1, 2027 (180 AI vNY): New Year Major Edition with multi-document synthesis and expanded reasoning.
+
 • March 1st ~ December 17th, 2027 (180 AI v10.00 + 180 Search & Browser Launch): Sometime in 2027, we are planning to release a new search engine named 180 Search with all the code and features added in 180 AI right now. Fortunately, we have decided to make a browser as well, which will include 180 AI—launching alongside our v10.00 milestone update on March 1st, 2027.
+
 Built and maintained by @SeanW180 at 180 Digital, Co.
